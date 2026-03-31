@@ -1,0 +1,136 @@
+\documentclass[12pt, a4paper]{article}
+%\documentclass[11pt, margin=.7cm, a4paper]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage{amsfonts,amssymb,color,graphicx,setspace,textcomp,lastpage,vmargin,pstricks,tikz,multirow,fancyheadings}
+\usepackage{tikz}
+\usepackage{pdflscape}
+\usepackage{scalefnt}
+\usetikzlibrary{decorations.text, arrows.meta}
+\usepackage{geometry}
+%\geometry{margin=3cm,footskip=0.25cm}
+
+\geometry{a4paper,
+            left=3.5cm,
+            right=1cm,
+            top=3cm,
+            bottom=1cm,
+            footskip=.25cm}
+
+\setpapersize{A4}
+\pagestyle{empty}
+
+\begin{document}
+
+\newpage
+
+%\begin{landscape}
+
+\scalefont{0.8}
+
+.
+\vspace{2cm}
+
+Première base : Uracile
+\newline
+\begin{tabular}{ | c || clc | clc | clc | clc | }
+\hline
+& \multicolumn{12}{|c|}{deuxième base} \\
+\hline
+troisième base  & U & & & C & & & A & & & G & & \\
+\hline
+\hline
+U & UUU & Phénylalanine & F & UCU & Sérine & S & UAU & Tyrosine & Y & UGU & Cystèine & C \\
+\hline
+C &  UUC & Phénylalanine & F & UCC & Sérine & S & UAC & Tyrosine & Y & UGC & Cystèine & C \\
+\hline
+A &  UUA & Leucine & L & UCA & Sérine & S & UAA & -stop- & & UGA & Sélénocystéine & U \\
+\hline
+G &  UUG & Leucine & L & UCG & Sérine & S & UAG & Pyrrolysine & O & UGG & Tryptophane & W \\
+\hline
+\end{tabular}
+
+\vspace{3cm}
+
+
+Première base : Cytosine
+\newline
+
+\begin{tabular}{ | c || clc | clc | clc | clc | }
+\hline
+& \multicolumn{12}{|c|}{deuxième base} \\
+\hline
+troisième base  & U & & & C & & & A & & & G & & \\
+\hline
+\hline
+U & CUU & Leucine & L & CCU & Proline & P & CAU & Histidine & H & CGU & Arginine & R \\
+\hline
+C &  CUC & Leucine & L & CCC & Proline & P & CAC & Histidine & H & CGC & Arginine & R \\
+\hline
+A &  CUA & Leucine & L & CCA & Proline & P & CAA & Glutamine & Q & CGA & Arginine & R \\
+\hline
+G &  CUG & Leucine & L & CCG & Proline & P & CAG & Glutamine & Q & CGG & Arginine & R \\
+\hline
+\end{tabular}
+
+\vspace{3cm}
+
+
+Première base : Adénine
+\newline
+
+\begin{tabular}{ | c || clc | clc | clc | clc | }
+\hline
+& \multicolumn{12}{|c|}{deuxième base} \\
+\hline
+troisième base  & U & & & C & & & A & & & G & & \\
+\hline
+\hline
+U & AUU & Isoleucine & I & ACU & Thréonine & T & AAU & Asparagine & N & AGU & Sérine & S \\
+\hline
+C &  AUC & Isoleucine & I & ACC & Thréonine & T & AAC & Asparagine & N & AGC & Sérine & S \\
+\hline
+A &  AUA & Isoleucine & I & ACA & Thréonine & T & AAA & Lysine & K & AGA & Arginine & R \\
+\hline
+G &  AUG & -initiation- & & ACG & Thréonine & T& AAG & Lysine & K & AGG & Arginine & R \\
+%G &  AUG & Méthionine & M & ACG & Thréonine & T& AAG & Lysine & K & AGG & Arginine & R \\
+\hline
+\end{tabular}
+
+\vspace{3cm}
+
+
+%init
+%-init- ACESHIGH -stop-
+%AUG
+%GCA UGU GAG AGU
+%CAU AUC GGG CAC
+%UGA
+
+
+%AUGGCAUGUGAGAGUCAUAUCGGGCACUGA
+%TACCGTACACT
+
+
+
+Première base : Guanine
+\newline
+
+\begin{tabular}{ | c || clc | clc | clc | clc | }
+\hline
+& \multicolumn{12}{|c|}{deuxième base} \\
+\hline
+troisième base  & U & & & C & & & A & & & G & & \\
+\hline
+\hline
+U & GUU & Valine & V & GCU & Alanine & A & GAU & Acide Aspartique & D & GGU & Glycine & G \\
+\hline
+C &  GUC & Valine & V & GCC & Alanine & A & GAC & Acide Aspartique & D & GGC & Glycine & G \\
+\hline
+A &  GUA & Valine & V & GCA & Alanine & A & GAA & Acide Glutamique & E & GGA & Glycine & G \\
+\hline
+G &  GUG & Valine & V & GCG & Alanine & A & GAG & Acide Glutamique & E & GGG & Glycine & G \\
+\hline
+\end{tabular}
+%\end{landscape}
+
+\end{document}
